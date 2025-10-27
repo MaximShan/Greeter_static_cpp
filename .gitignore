@@ -1,0 +1,22 @@
+# Папки сборки
+Greeter_solution/x64/
+Greeter_solution/Debug/
+Greeter_solution/Release/
+GreeterLib/x64/
+GreeterLib/Debug/ 
+GreeterLib/Release/
+Greeter_App/x64/
+Greeter_App/Debug/
+Greeter_App/Release/
+
+# Visual Studio
+.vs/
+*.user
+*.sdf
+*.opendb
+
+# Исполняемые файлы
+*.exe
+*.lib
+*.pdb
+*.ilk
